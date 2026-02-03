@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Data directories - don't commit database files
+data/
+test_data/
+cluster_data/
+indexed_data/
+masterless_data/
+test_cluster_data/
+test_indexed_data/
+test_masterless_data/
+durability_benchmark/
+atomicity_benchmark/
+benchmark_data/
+test_concurrent_bulk/
+test_persistence/
+
+# Database files
+*.json
+*.log
+*.tmp
+*.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
