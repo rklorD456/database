@@ -321,15 +321,6 @@ If leader election doesn't complete:
 2. Check firewall settings
 3. Restart all nodes simultaneously
 
-## Future Enhancements
-
-- [ ] Compression for storage and network
-- [ ] Snapshotting for faster recovery
-- [ ] Range queries and secondary indexes
-- [ ] Multi-datacenter replication
-- [ ] Read replicas for scaling reads
-- [ ] Monitoring and metrics
-- [ ] Admin UI/dashboard
 
 ## License
 
